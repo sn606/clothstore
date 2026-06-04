@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Products</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<nav>
+  <div class="nav-left">
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Collections</a></li>
+      <li><a href="#">New</a></li>
+    </ul>
+  </div>
+
+  <div class="nav-center">
+    <img src="images/logo.svg" alt="Logo">
+  </div>
+
+  <div class="nav-right">
+    <button class="icon-btn">
+      <img src="images/heart.svg" alt="Wishlist">
+    </button>
+
+    <button class="cart-pill">
+      <img src="images/cart.svg" alt="">
+    </button>
+
+    <button class="icon-btn">
+      <img src="images/profile.svg" alt="Profile">
+    </button>
+  </div>
+</nav>
+
+<div class="page">
+
+  <aside class="sidebar">
+    <div class="sidebar-title">
+      Filters
+    </div>
+
+    <div class="filter-label">Size</div>
+    <div class="size-row">
+      <button class="sz" onclick="this.classList.toggle('on')">XS</button>
+      <button class="sz" onclick="this.classList.toggle('on')">S</button>
+      <button class="sz" onclick="this.classList.toggle('on')">M</button>
+      <button class="sz on" onclick="this.classList.toggle('on')">L</button>
+      <button class="sz" onclick="this.classList.toggle('on')">XL</button>
+      <button class="sz" onclick="this.classList.toggle('on')">2X</button>
+    </div>
+
+    <div class="avail-block">
+      <div class="avail-header">
+        Availability <span class="chev">▲</span>
+      </div>
+
+      <div class="avail-list">
+        <label class="avail-row">
+          <input type="checkbox" checked/>
+          <div class="cb"></div>
+          <span>Availability</span>
+          <span class="avail-count">(450)</span>
+        </label>
+
+        <label class="avail-row">
+          <input type="checkbox"/>
+          <div class="cb"></div>
+          <span>Out Of Stack</span>
+          <span class="avail-count">(18)</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="f-row">Category <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+    <div class="f-row">Colors <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+    <div class="f-row">Price Range <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+    <div class="f-row">Collections <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+    <div class="f-row">Tags <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+    <div class="f-row">Ratings <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+  </aside>
+
+  <main class="main">
+    <div class="breadcrumb">Home / <strong>Products</strong></div>
+    <h1 class="page-title">Products</h1>
+
+    <div class="top-bar">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" class="search-icon">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input type="text" placeholder="Search" />
+      </div>
+
+      <div class="menu-grid">
+        <button class="tag-btn on">NEW</button>
+        <button class="tag-btn">SHIRTS</button>
+        <button class="tag-btn">POLO SHIRTS</button>
+        <button class="tag-btn">SHORTS</button>
+        <button class="tag-btn">SUITS</button>
+
+        <button class="tag-btn">BEST SELLERS</button>
+        <button class="tag-btn">T-SHIRTS</button>
+        <button class="tag-btn">JEANS</button>
+        <button class="tag-btn">JACKETS</button>
+        <button class="tag-btn">COATS</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-img">
+          <img src="images/piece1.png" alt="">
+
+        </div>
+        <div class="card-sub">Cotton T Shirt <span class="dot" style="background:#e8dcc8;"></span></div>
+        <div class="card-bottom">
+          <span class="card-name">Basic Slim Fit T-Shirt</span>
+          <span class="card-price">$ 199</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="images/piece2.png" alt="">
+        </div>
+        <div class="card-sub">Crewneck T-Shirt <span class="dot" style="background:#1a1a18;"></span></div>
+        <div class="card-bottom">
+          <span class="card-name">Basic Heavy Weight T-Shirt</span>
+          <span class="card-price">$ 199</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="images/piece3.png" alt="">
+        </div>
+        <div class="card-sub">Cotton T Shirt</div>
+        <div class="card-bottom">
+          <span class="card-name">Full Sleeve Zipper</span>
+          <span class="card-price">$ 199</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="images/piece1.png" alt="">
+        </div>
+        <div class="card-sub">Cotton T Shirt</div>
+        <div class="card-bottom">
+          <span class="card-name">Full Sleeve Zipper</span>
+          <span class="card-price">$ 199</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="images/piece2.png" alt="">
+        </div>
+        <div class="card-sub">Cotton T Shirt</div>
+        <div class="card-bottom">
+          <span class="card-name">Full Sleeve Zipper</span>
+          <span class="card-price">$ 199</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="images/piece3.png" alt="">
+        </div>
+        <div class="card-sub">Cotton T Shirt</div>
+        <div class="card-bottom">
+          <span class="card-name">Full Sleeve Zipper</span>
+          <span class="card-price">$ 199</span>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
